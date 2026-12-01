@@ -1,11 +1,11 @@
 # TODO — Projet Médiathèque+
 
 ## 1. Analyse et modélisation
-- [ ] Identifier les entités et leurs attributs.
-- [ ] Réaliser le MCD avec les associations et les cardinalités.
-- [ ] Réaliser le modèle relationnel (MLD).
-- [ ] Définir les clés primaires (PK) et étrangères (FK).
-- [ ] Identifier les relations plusieurs-à-plusieurs.
+- [v] Identifier les entités et leurs attributs.
+- [v] Réaliser le MCD avec les associations et les cardinalités.
+- [v] Réaliser le modèle relationnel (MLD).
+- [v] Définir les clés primaires (PK) et étrangères (FK).
+- [v] Identifier les relations plusieurs-à-plusieurs.
 - [ ] Expliquer la normalisation et présenter au moins 3 dépendances fonctionnelles.
 - [ ] Documenter les hypothèses et les règles métier.
 
