@@ -1,0 +1,576 @@
+{
+  "format": "meriz-mcd",
+  "version": 2,
+  "name": "New document",
+  "mcd": {
+    "properties": [
+      {
+        "id": "b35e34ac-8e46-4d47-ae99-50ee6f89c750",
+        "name": "id_agence",
+        "type": "entier"
+      },
+      {
+        "id": "fd2a1e7c-5615-4761-81f4-15b79d1acb17",
+        "name": "nom",
+        "type": "texte"
+      },
+      {
+        "id": "b88933e8-5afe-412b-a444-977aaa49bdd4",
+        "name": "adresse",
+        "type": "texte"
+      },
+      {
+        "id": "8662ed1e-5433-4a44-9503-18da48e1756b",
+        "name": "id_oeuvre",
+        "type": "entier"
+      },
+      {
+        "id": "ab5adc5e-ca50-4f3c-9d3b-f55be8e4104f",
+        "name": "titre",
+        "type": "texte"
+      },
+      {
+        "id": "006e6b8a-24ca-497a-8d6d-db96b75761ca",
+        "name": "auteur",
+        "type": "texte"
+      },
+      {
+        "id": "dc2a4fa5-4e77-495e-854a-ea0e669d7485",
+        "name": "genre",
+        "type": "texte"
+      },
+      {
+        "id": "239d1804-fe9b-4cde-871b-1db986c9ac5e",
+        "name": "id_exemplaire",
+        "type": "entier"
+      },
+      {
+        "id": "2882acbb-bfc2-4597-832a-749ed71b4a53",
+        "name": "code_barres",
+        "type": "texte"
+      },
+      {
+        "id": "16f4f133-7739-4d53-95cc-ace9b8341af0",
+        "name": "statut",
+        "type": "texte"
+      },
+      {
+        "id": "c40ea600-c011-4a2d-9fc5-649475eea4c7",
+        "name": "id_agence",
+        "type": "entier"
+      },
+      {
+        "id": "de7fc61d-e5a6-47d7-9833-c2a0fe5dcb38",
+        "name": "id_oeuvre",
+        "type": "entier"
+      },
+      {
+        "id": "272cc6b7-4d36-4c6e-89d3-77e5f3168d50",
+        "name": "id_adherent",
+        "type": "entier"
+      },
+      {
+        "id": "8c234f0a-b617-4642-ab16-ce14dd6e29e0",
+        "name": "nom",
+        "type": "texte"
+      },
+      {
+        "id": "a8e87d21-398a-46be-b272-60d8f51ef80d",
+        "name": "prenom",
+        "type": "texte"
+      },
+      {
+        "id": "32a39961-09b8-403e-ab2b-f44d5b6ad457",
+        "name": "email",
+        "type": "texte"
+      },
+      {
+        "id": "6447a233-5ad7-4907-8d19-bf516b9524ef",
+        "name": "id_employe",
+        "type": "entier"
+      },
+      {
+        "id": "936fa773-3c08-4619-8b67-52349eecae2e",
+        "name": "nom",
+        "type": "texte"
+      },
+      {
+        "id": "9f3b6587-c80f-42fe-89a8-a4fd71175cd1",
+        "name": "prenom",
+        "type": "texte"
+      },
+      {
+        "id": "498abfce-0f2b-4489-9e0a-66e5345fda77",
+        "name": "fonction",
+        "type": "texte"
+      },
+      {
+        "id": "9c3bcae3-9c21-4e6b-93c2-b54f9c41d3df",
+        "name": "id_reservation",
+        "type": "entier"
+      },
+      {
+        "id": "a537c339-ccba-401f-83dc-7958b0e3ebcd",
+        "name": "date_reservation",
+        "type": "texte"
+      },
+      {
+        "id": "533da87a-fd8b-447a-80de-91d3700e1a81",
+        "name": "statut",
+        "type": "texte"
+      },
+      {
+        "id": "163a0766-50c2-4f99-87ad-85bc2cb80fc5",
+        "name": "id_adherent",
+        "type": "entier"
+      },
+      {
+        "id": "95229b8b-c853-47ac-a241-b281d41c89a7",
+        "name": "id_oeuvre)",
+        "type": "entier"
+      },
+      {
+        "id": "2923a3a3-c9db-49fc-9ce6-72e8c461b907",
+        "name": "id_emprunt",
+        "type": "entier"
+      },
+      {
+        "id": "92f9e5cf-09b9-4878-8e02-5682839e8c1d",
+        "name": "date_emprunt",
+        "type": "date"
+      },
+      {
+        "id": "8b182621-d911-404c-b462-571bdb6819f3",
+        "name": "date_retour",
+        "type": "date"
+      },
+      {
+        "id": "e55e17c6-9c2d-4b0d-96c3-99bf0663f5f8",
+        "name": "date_echeance",
+        "type": "date"
+      },
+      {
+        "id": "e759c88a-1a0d-42fe-b7e2-d72cb0d71669",
+        "name": "id 1",
+        "type": "entier"
+      }
+    ],
+    "entities": [
+      {
+        "id": "92df4212-17a7-40c0-ab45-8a4a49df58e3",
+        "name": "AGENCE",
+        "attributes": [
+          {
+            "propertyId": "b35e34ac-8e46-4d47-ae99-50ee6f89c750",
+            "isIdentifier": true
+          },
+          {
+            "propertyId": "fd2a1e7c-5615-4761-81f4-15b79d1acb17",
+            "isIdentifier": false
+          },
+          {
+            "propertyId": "b88933e8-5afe-412b-a444-977aaa49bdd4",
+            "isIdentifier": false
+          }
+        ]
+      },
+      {
+        "id": "2a3a9589-54db-41a1-a4ec-26e4eb8323a8",
+        "name": "OEUVRE",
+        "attributes": [
+          {
+            "propertyId": "8662ed1e-5433-4a44-9503-18da48e1756b",
+            "isIdentifier": true
+          },
+          {
+            "propertyId": "ab5adc5e-ca50-4f3c-9d3b-f55be8e4104f",
+            "isIdentifier": false
+          },
+          {
+            "propertyId": "006e6b8a-24ca-497a-8d6d-db96b75761ca",
+            "isIdentifier": false
+          },
+          {
+            "propertyId": "dc2a4fa5-4e77-495e-854a-ea0e669d7485",
+            "isIdentifier": false
+          }
+        ]
+      },
+      {
+        "id": "f28a6139-e007-4de3-b739-9baebfebe618",
+        "name": "EXEMPLAIRE",
+        "attributes": [
+          {
+            "propertyId": "239d1804-fe9b-4cde-871b-1db986c9ac5e",
+            "isIdentifier": true
+          },
+          {
+            "propertyId": "2882acbb-bfc2-4597-832a-749ed71b4a53",
+            "isIdentifier": false
+          },
+          {
+            "propertyId": "16f4f133-7739-4d53-95cc-ace9b8341af0",
+            "isIdentifier": false
+          }
+        ]
+      },
+      {
+        "id": "67d6fe9f-5fda-4ccb-8ba7-081174731691",
+        "name": "ADHERENT",
+        "attributes": [
+          {
+            "propertyId": "272cc6b7-4d36-4c6e-89d3-77e5f3168d50",
+            "isIdentifier": true
+          },
+          {
+            "propertyId": "8c234f0a-b617-4642-ab16-ce14dd6e29e0",
+            "isIdentifier": false
+          },
+          {
+            "propertyId": "a8e87d21-398a-46be-b272-60d8f51ef80d",
+            "isIdentifier": false
+          },
+          {
+            "propertyId": "32a39961-09b8-403e-ab2b-f44d5b6ad457",
+            "isIdentifier": false
+          }
+        ]
+      },
+      {
+        "id": "ee7b2f6f-029e-4801-a24c-c6159987644e",
+        "name": "EMPLOYE",
+        "attributes": [
+          {
+            "propertyId": "6447a233-5ad7-4907-8d19-bf516b9524ef",
+            "isIdentifier": true
+          },
+          {
+            "propertyId": "936fa773-3c08-4619-8b67-52349eecae2e",
+            "isIdentifier": false
+          },
+          {
+            "propertyId": "9f3b6587-c80f-42fe-89a8-a4fd71175cd1",
+            "isIdentifier": false
+          },
+          {
+            "propertyId": "498abfce-0f2b-4489-9e0a-66e5345fda77",
+            "isIdentifier": false
+          }
+        ]
+      },
+      {
+        "id": "b84d2607-65f4-4ba0-a093-ccd1c0a5dfba",
+        "name": "RESERVATION",
+        "attributes": [
+          {
+            "propertyId": "9c3bcae3-9c21-4e6b-93c2-b54f9c41d3df",
+            "isIdentifier": true
+          },
+          {
+            "propertyId": "a537c339-ccba-401f-83dc-7958b0e3ebcd",
+            "isIdentifier": false
+          },
+          {
+            "propertyId": "533da87a-fd8b-447a-80de-91d3700e1a81",
+            "isIdentifier": false
+          }
+        ]
+      },
+      {
+        "id": "f8c529aa-d18c-46fa-8000-3045a86e39a0",
+        "name": "Emprunt",
+        "attributes": [
+          {
+            "propertyId": "2923a3a3-c9db-49fc-9ce6-72e8c461b907",
+            "isIdentifier": true
+          },
+          {
+            "propertyId": "92f9e5cf-09b9-4878-8e02-5682839e8c1d",
+            "isIdentifier": false
+          },
+          {
+            "propertyId": "8b182621-d911-404c-b462-571bdb6819f3",
+            "isIdentifier": false
+          },
+          {
+            "propertyId": "e55e17c6-9c2d-4b0d-96c3-99bf0663f5f8",
+            "isIdentifier": false
+          }
+        ]
+      }
+    ],
+    "associations": [
+      {
+        "id": "7d75a8c8-f97f-42f8-b353-08e2b0160bb1",
+        "name": "Possède",
+        "attributes": [],
+        "legs": [
+          {
+            "id": "f5f92667-b51e-48b8-aff8-6d384482e462",
+            "entityId": "f28a6139-e007-4de3-b739-9baebfebe618",
+            "cardinality": {
+              "min": 1,
+              "max": 1
+            }
+          },
+          {
+            "id": "d2f66913-d7ac-4bd2-b41a-a6941211c35e",
+            "entityId": "92df4212-17a7-40c0-ab45-8a4a49df58e3",
+            "cardinality": {
+              "min": 1,
+              "max": "n"
+            }
+          }
+        ]
+      },
+      {
+        "id": "5435d95b-543d-4953-88ba-4edab324d795",
+        "name": "Possède",
+        "attributes": [],
+        "legs": [
+          {
+            "id": "935126e1-eda6-4369-89aa-87148aafcef2",
+            "entityId": "2a3a9589-54db-41a1-a4ec-26e4eb8323a8",
+            "cardinality": {
+              "min": 1,
+              "max": "n"
+            }
+          },
+          {
+            "id": "6f7f5752-d347-4803-aa41-ba3789c9eeb6",
+            "entityId": "f28a6139-e007-4de3-b739-9baebfebe618",
+            "cardinality": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "f73ae0e7-25d4-4af5-bff3-101fb5529f48",
+        "name": "Effectue",
+        "attributes": [],
+        "legs": [
+          {
+            "id": "af67eddc-e9a0-4236-bd81-044c5e811c44",
+            "entityId": "f8c529aa-d18c-46fa-8000-3045a86e39a0",
+            "cardinality": {
+              "min": 1,
+              "max": "n"
+            }
+          },
+          {
+            "id": "c3aa25b0-8301-4040-b691-f45b30edce3b",
+            "entityId": "67d6fe9f-5fda-4ccb-8ba7-081174731691",
+            "cardinality": {
+              "min": 0,
+              "max": "n"
+            }
+          }
+        ]
+      },
+      {
+        "id": "e20ca3b5-cbe3-4c0a-bc68-0187712d3c95",
+        "name": "Concerne",
+        "attributes": [],
+        "legs": [
+          {
+            "id": "9c17bd33-2d19-4749-9657-f00c8faf1571",
+            "entityId": "f8c529aa-d18c-46fa-8000-3045a86e39a0",
+            "cardinality": {
+              "min": 1,
+              "max": 1
+            }
+          },
+          {
+            "id": "308f5a7d-b818-471c-9d0f-2171d843bc3c",
+            "entityId": "f28a6139-e007-4de3-b739-9baebfebe618",
+            "cardinality": {
+              "min": 0,
+              "max": "n"
+            }
+          }
+        ]
+      },
+      {
+        "id": "270eca9c-b0c6-4804-b372-5b785616993e",
+        "name": "Enregistre",
+        "attributes": [],
+        "legs": [
+          {
+            "id": "b1971439-cfd5-4934-8155-9d7ede44ef0c",
+            "entityId": "ee7b2f6f-029e-4801-a24c-c6159987644e",
+            "cardinality": {
+              "min": 0,
+              "max": "n"
+            }
+          },
+          {
+            "id": "d134c376-1e92-4341-b9c7-e8c30bf1fb5a",
+            "entityId": "f8c529aa-d18c-46fa-8000-3045a86e39a0",
+            "cardinality": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "4cdaf0e6-27a3-49d2-8fa7-4b22693e1160",
+        "name": "Effectue",
+        "attributes": [],
+        "legs": [
+          {
+            "id": "9970e0d5-aa07-4ae0-af9d-bba001e62b24",
+            "entityId": "b84d2607-65f4-4ba0-a093-ccd1c0a5dfba",
+            "cardinality": {
+              "min": 1,
+              "max": 1
+            }
+          },
+          {
+            "id": "25bccb5a-b9ba-4e23-93bc-99eb3a1bb17e",
+            "entityId": "67d6fe9f-5fda-4ccb-8ba7-081174731691",
+            "cardinality": {
+              "min": 0,
+              "max": "n"
+            }
+          }
+        ]
+      },
+      {
+        "id": "af0bde84-bf80-47e2-afbd-08496d8bb037",
+        "name": "Concerne",
+        "attributes": [],
+        "legs": [
+          {
+            "id": "38e05d05-a6d0-4b97-bd35-b067dd34370b",
+            "entityId": "2a3a9589-54db-41a1-a4ec-26e4eb8323a8",
+            "cardinality": {
+              "min": 0,
+              "max": "n"
+            }
+          },
+          {
+            "id": "7e75dd96-728f-47fe-ba71-e411e5599f7b",
+            "entityId": "b84d2607-65f4-4ba0-a093-ccd1c0a5dfba",
+            "cardinality": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "layout": {
+    "92df4212-17a7-40c0-ab45-8a4a49df58e3": {
+      "x": 46,
+      "y": -361.1124801635742
+    },
+    "2a3a9589-54db-41a1-a4ec-26e4eb8323a8": {
+      "x": 329,
+      "y": -276.2624740600586
+    },
+    "f28a6139-e007-4de3-b739-9baebfebe618": {
+      "x": 77,
+      "y": -700.2624740600586
+    },
+    "67d6fe9f-5fda-4ccb-8ba7-081174731691": {
+      "x": 616,
+      "y": -265.2624740600586
+    },
+    "ee7b2f6f-029e-4801-a24c-c6159987644e": {
+      "x": 1067,
+      "y": -660.2624740600586
+    },
+    "b84d2607-65f4-4ba0-a093-ccd1c0a5dfba": {
+      "x": 1078,
+      "y": -404.2624740600586
+    },
+    "7d75a8c8-f97f-42f8-b353-08e2b0160bb1": {
+      "x": 96,
+      "y": -491.6811943054199
+    },
+    "d2f66913-d7ac-4bd2-b41a-a6941211c35e": {
+      "x": 136.6500244140625,
+      "y": -381.01350593566895
+    },
+    "5435d95b-543d-4953-88ba-4edab324d795": {
+      "x": 375,
+      "y": -577.6811943054199
+    },
+    "935126e1-eda6-4369-89aa-87148aafcef2": {
+      "x": 424.7083435058594,
+      "y": -448.58850288391113
+    },
+    "f8c529aa-d18c-46fa-8000-3045a86e39a0": {
+      "x": 641,
+      "y": -638.6811943054199
+    },
+    "f73ae0e7-25d4-4af5-bff3-101fb5529f48": {
+      "x": 662,
+      "y": -370.6811943054199
+    },
+    "af67eddc-e9a0-4236-bd81-044c5e811c44": {
+      "x": 718.1500244140625,
+      "y": -388.0478630065918
+    },
+    "c3aa25b0-8301-4040-b691-f45b30edce3b": {
+      "x": 722,
+      "y": -288.1811943054199
+    },
+    "e20ca3b5-cbe3-4c0a-bc68-0187712d3c95": {
+      "x": 447,
+      "y": -733.6811943054199
+    },
+    "308f5a7d-b818-471c-9d0f-2171d843bc3c": {
+      "x": 357.691650390625,
+      "y": -673.1551685333252
+    },
+    "270eca9c-b0c6-4804-b372-5b785616993e": {
+      "x": 877,
+      "y": -656.0311851501465
+    },
+    "d134c376-1e92-4341-b9c7-e8c30bf1fb5a": {
+      "x": 842.5,
+      "y": -563.3478736877441
+    },
+    "b1971439-cfd5-4934-8155-9d7ede44ef0c": {
+      "x": 999.75,
+      "y": -569.6385135650635
+    },
+    "4cdaf0e6-27a3-49d2-8fa7-4b22693e1160": {
+      "x": 920,
+      "y": -201.03118515014648
+    },
+    "25bccb5a-b9ba-4e23-93bc-99eb3a1bb17e": {
+      "x": 866.9249877929688,
+      "y": -190.62914276123047
+    },
+    "af0bde84-bf80-47e2-afbd-08496d8bb037": {
+      "x": 818.349853515625,
+      "y": 103.59392929077148
+    },
+    "7e75dd96-728f-47fe-ba71-e411e5599f7b": {
+      "x": 1235.9060668945312,
+      "y": -1.9060707092285156
+    },
+    "38e05d05-a6d0-4b97-bd35-b067dd34370b": {
+      "x": 555.9060668945312,
+      "y": 38.093929290771484
+    }
+  },
+  "mpd": {
+    "dialect": "mysql",
+    "overrides": {
+      "c40ea600-c011-4a2d-9fc5-649475eea4c7": "INT",
+      "de7fc61d-e5a6-47d7-9833-c2a0fe5dcb38": "INT",
+      "163a0766-50c2-4f99-87ad-85bc2cb80fc5": "INT",
+      "95229b8b-c853-47ac-a241-b281d41c89a7": "INT",
+      "92f9e5cf-09b9-4878-8e02-5682839e8c1d": "DATE",
+      "8b182621-d911-404c-b462-571bdb6819f3": "DATE",
+      "e55e17c6-9c2d-4b0d-96c3-99bf0663f5f8": "DATE"
+    }
+  }
+}
