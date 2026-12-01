@@ -14,7 +14,7 @@
 - [ ] Créer le script SQL de création des tables.
 - [ ] Définir les PK, FK, `NOT NULL`, `UNIQUE` et `CHECK` pertinents.
 - [ ] Ajouter les index nécessaires.
-- [ ] Créer le script SQL d'insertion des données de test.
+- [v] Créer le script SQL d'insertion des données de test.
 - [ ] Insérer plusieurs agences, œuvres, éditions, auteurs, catégories, exemplaires, adhérents et employés.
 - [ ] Prévoir des prêts actifs et clôturés.
 - [ ] Ajouter des prêts en retard.
