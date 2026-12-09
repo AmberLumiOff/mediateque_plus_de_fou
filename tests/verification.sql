@@ -1,0 +1,32 @@
+USE mediatheque_plus;
+
+SELECT 'AGENCE' AS table_test, COUNT(*) AS nombre_lignes FROM AGENCE
+UNION ALL SELECT 'OEUVRE', COUNT(*) FROM OEUVRE
+UNION ALL SELECT 'EDITION', COUNT(*) FROM EDITION
+UNION ALL SELECT 'EXEMPLAIRE', COUNT(*) FROM EXEMPLAIRE
+UNION ALL SELECT 'ADHERENT', COUNT(*) FROM ADHERENT
+UNION ALL SELECT 'EMPLOYE', COUNT(*) FROM EMPLOYE
+UNION ALL SELECT 'EMPRUNT', COUNT(*) FROM EMPRUNT
+UNION ALL SELECT 'RESERVATION', COUNT(*) FROM RESERVATION;
+
+SELECT statut_exemplaire, COUNT(*) AS nombre
+FROM EXEMPLAIRE
+GROUP BY statut_exemplaire;
+
+SELECT COUNT(*) AS prets_actifs
+FROM EMPRUNT
+WHERE date_retour IS NULL;
+
+SELECT COUNT(*) AS prets_clotures
+FROM EMPRUNT
+WHERE date_retour IS NOT NULL;
+
+SELECT o.titre
+FROM OEUVRE o
+LEFT JOIN EDITION ed ON ed.id_oeuvre = o.id_oeuvre
+LEFT JOIN EXEMPLAIRE ex ON ex.id_edition = ed.id_edition
+LEFT JOIN EMPRUNT em ON em.id_exemplaire = ex.id_exemplaire
+GROUP BY o.id_oeuvre, o.titre
+HAVING COUNT(em.id_emprunt) = 0;
+
+SELECT * FROM vue_analyste_agence;
